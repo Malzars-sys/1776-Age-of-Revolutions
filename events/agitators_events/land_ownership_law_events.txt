@@ -1380,7 +1380,12 @@ land_ownership_law_events.11 = {
 			ig_approval < 5
 		}
 		NOT = {
-			country_has_state_religion = rel:animist
+			OR = {
+				country_has_state_religion = rel:animist
+				country_has_state_religion = rel:aor1776_hawaiian_religion
+				country_has_state_religion = rel:aor1776_maori_religion
+				country_has_state_religion = rel:aor1776_dahomean_vodun
+			}
 		}
 	}
 
