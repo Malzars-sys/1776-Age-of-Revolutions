@@ -1,0 +1,20 @@
+# Minorités religieuses · Moyen-Orient
+
+## Deux corrections appliquées
+
+**MO-ZAI.** Les hautes terres du Nord sont le noyau historique zaydite. Le pouvoir qasimide s’est étendu à des régions chaféites et à d’autres communautés. La domination de l’imamat ne suffit donc pas à fixer la confession d’un fragment. À Azal, le scénario distingue déjà 535 497 et 7 650 Yéménites chiites de 211 649 Yéménites sunnites, ainsi que des résidents bedouins, juifs et soudanais. Le modèle emploie exclusivement Zaydite pour les deux blocs chiites du noyau d’Azal, soit **543 147** habitants nominaux. Ce choix interprète la catégorie chiite existante à l’échelle de l’agrégat et ne prétend pas mesurer la part historique des ismaéliens. Lahej garde ses 6 801 Chiites. La religion d’État et celle du dirigeant d’Azal restent zaydites. Les nouveaux blocs de même religion peuvent atteindre une meilleure composante d’acceptation religieuse et contribuer au groupe des dévots suivant les règles normales. [Dresch, *A History of Modern Yemen*](https://assets.cambridge.org/97805217/90925/sample/9780521790925ws.pdf)
+
+**MO-OUR.** Dans le fragment perse d’Ourmia, 35 753 Assyriens héritant d’Orthodoxe orientale deviennent membres de l’**Église de l’Orient**. Le modèle distingue l’Église de rite syriaque oriental des Églises orthodoxes orientales. Il conserve les 1 430 Assyriens catholiques explicites. La documentation d’Ourmia décrit la tradition locale et les contacts missionnaires, avec un détail nettement supérieur au XIXᵉ siècle. L’effectif repris ne provient pas d’un relevé confessionnel de 1776. [Iranica, Assyrians in Iran](https://www.iranicaonline.org/articles/assyrians-in-iran-i-community/) · [Iranica, Christian Missions in Persia](https://www.iranicaonline.org/articles/christianity-viii/)
+
+## Décisions de conservation après revue
+
+| Tradition | Repère historique et périmètre | Condition d’une future attribution |
+| --- | --- | --- |
+| Druzes et maronites | Les communautés druzes et l’Église maronite coexistent au Mont-Liban. Le synode maronite de 1736 constitue un repère institutionnel distinct. | Les blocs arabophones du Liban ne ventilent ni districts ni confessions. Associer une localité ou un agrégat identifié aux deux institutions. |
+| Yézidis | Le Sinjar et les communautés à l’est du Tigre donnent des repères géographiques. La tradition et ses institutions ont une histoire propre. | Les 172 551 Kurdes sunnites du fragment de Mossoul ne dénombrent pas la communauté yézidie. Une ventilation démographique et territoriale est nécessaire. |
+| Ismaéliens | Distinguer les communautés du Yémen occidental, notamment celles de l’aire de Haraz documentées par Dresch, et les communautés du Bilad al-Sham. | Localiser les blocs avant de distinguer des communautés ismaéliennes et zaydites. La simulation ne contient pas de source pour chiffrer une proportion d’Ismaéliens à Azal. |
+| Alaouites, Alévis et Qizilbash | Les Alaouites du littoral syro-libanais et les traditions alévies et qizilbash d’Anatolie ont des trajectoires distinctes. Les libellés actuels et leurs périmètres ont aussi une histoire. | La région et la culture d’un vaste bloc chiite ne désignent pas à elles seules une communauté ou une institution. |
+| Mandéens | Les communautés baptismales du sud de la Mésopotamie et du Khuzestan sont documentées, notamment par des récits de voyageurs et des contacts avec les missionnaires. | Isoler une communauté identifiable parmi les populations des villes et cours d’eau du Bas-Irak et du Khuzestan. |
+| Syriaques orthodoxes et chaldéens catholiques | Les Syriac Orthodox et les Églises catholiques de Mardin, Diyarbakır et Haute-Mésopotamie ont des institutions distinctes. Les unions et juridictions se développent à des dates et lieux différents. | Conserver les blocs assyriens agrégés de Mossoul, Diyarbakır, Deir ez-Zor, Bagdad et du Khuzestan en attendant un appariement paroissial. Le rite chaldéen catholique demande une attribution documentaire propre. |
+
+[Sources MO-OUR, MO-ZAI, MO-SYR et MO-LEV](SOURCES.md)
