@@ -120,7 +120,7 @@ gov_zaidi_imamate = {
 
 	possible = {
 		has_law_or_variant = law_type:law_theocracy
-		country_has_state_religion = rel:shiite
+		OR = { country_has_state_religion = rel:shiite country_has_state_religion = rel:aor1776_zaydi }
 		OR = {
 			AND = {
 				exists = c:ZAI
@@ -255,6 +255,9 @@ gov_oriental_orthodox_theocracy = {
 		OR = {
 			country_has_state_religion = rel:orthodox
 			country_has_state_religion = rel:oriental_orthodox
+			country_has_state_religion = rel:aor1776_coptic_orthodox
+			country_has_state_religion = rel:aor1776_armenian_apostolic
+			country_has_state_religion = rel:aor1776_tewahedo
 		}
 	}
 
@@ -294,7 +297,7 @@ gov_shiite_theocracy = {
 
 	possible = {
 		has_law_or_variant = law_type:law_theocracy
-		country_has_state_religion = rel:shiite
+		OR = { country_has_state_religion = rel:shiite country_has_state_religion = rel:aor1776_zaydi }
 	}
 
 	on_government_type_change = {

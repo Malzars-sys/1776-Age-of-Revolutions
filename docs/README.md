@@ -2,6 +2,13 @@
 
 Ce dossier rassemble les rapports techniques, les recherches historiques, les documents de publication et les crédits du fork.
 
+## Cultures et religions de 1776
+
+- [Phase 4 · Rapport, atlas, nomenclature et protocole](reports/map/CULTURES_RELIGIONS_1776/PHASE_4/LIRE.html)
+- Phase 5 · [Rapport](reports/map/CULTURES_RELIGIONS_1776/PHASE_5/RAPPORT.md) · [Atlas](reports/map/CULTURES_RELIGIONS_1776/PHASE_5/ATLAS.html) · [Protocole joueur](reports/map/CULTURES_RELIGIONS_1776/PHASE_5/PROTOCOLE_VALIDATION_JOUEUR.md)
+- Phase 6 · [Rapport final](reports/map/CULTURES_RELIGIONS_1776/PHASE_6/RAPPORT.md) · [Atlas final](reports/map/CULTURES_RELIGIONS_1776/PHASE_6/ATLAS.html) · [Protocole unique de test](reports/map/CULTURES_RELIGIONS_1776/PHASE_6/PROTOCOLE_VALIDATION_JOUEUR.md)
+- Phase 7 · [Rapport](reports/map/CULTURES_RELIGIONS_1776/PHASE_7/RAPPORT.md) · [Atlas](reports/map/CULTURES_RELIGIONS_1776/PHASE_7/ATLAS.html) · [Protocole joueur](reports/map/CULTURES_RELIGIONS_1776/PHASE_7/PROTOCOLE_VALIDATION_JOUEUR.md)
+
 ## Cleanup / migration reports
 
 - [Index des phases CLEANUP](reports/cleanup/README.md) : reconstruction post-release, personnages, armées et rééquilibrage des républiques marchandes.

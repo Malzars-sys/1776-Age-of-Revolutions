@@ -4,6 +4,8 @@
 
 [Atlas interactif à cinq scénarios](ATLAS.html) · [Protocole de validation en jeu](PROTOCOLE_VALIDATION_JOUEUR.md) · [Reçu des contrôles statiques](VALIDATION_STATIQUE.json) · [Sources et points ouverts](SOURCES.md)
 
+**Retour du 28 novembre 2026** — Le mainteneur rapporte que tous ses essais régionaux de phase 3 ont réussi et signale des libellés à revoir. [Périmètre et preuves du retour](VALIDATION_JOUEUR_RAPPORTÉE.md).
+
 ## Résultat
 
 | Indicateur | Phase 2 | Phase 3 |

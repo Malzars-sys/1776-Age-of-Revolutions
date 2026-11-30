@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cultures et religions de 1776 · phase 4</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 75rem; margin: 1.5rem auto; padding: 0 1rem; font: 1rem/1.55 system-ui, sans-serif; }
+nav ul { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; padding-left: 1.2rem; }
+article { margin: 2.5rem 0; border-top: 1px solid GrayText; }
+table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; border: 1px solid GrayText; padding: .4rem .6rem; }
+pre { overflow: auto; padding: .8rem; background: color-mix(in srgb, CanvasText 7%, Canvas); }
+</style>
+</head>
+<body>
+<h1>Phase 4 · Cultures et religions de 1776</h1>
+<nav aria-label="Documents de la phase 4"><ul>
+<li><a href="ATLAS.html">Atlas interactif</a></li>
+<li><a href="#rapport">Rapport historique</a></li>
+<li><a href="#protocole">Protocole joueur</a></li>
+<li><a href="#noms">Nomenclature religieuse</a></li>
+<li><a href="#cultures">Nomenclature culturelle</a></li>
+<li><a href="ICONES_PROVISOIRES.tsv">Icônes provisoires</a></li>
+</ul></nav>
+<main>
+<article id="rapport"><h1 id="rapport-cultures-et-religions-de-1776-phase-4">Cultures et religions de 1776 · phase 4</h1>
+<p><a href="ATLAS.html">Atlas interactif</a> · <a href="#noms">Nomenclature religieuse</a> · <a href="#cultures">Nomenclature culturelle</a> · <a href="#protocole">Protocole joueur</a> · <a href="VALIDATION_STATIQUE.json">Contrôles statiques</a></p>
+<p>La phase 4 applique le <a href="../../../../../AGENTS.md#1j-nomenclature-culturelle-et-religieuse">point 1j du guide</a>. Le lot de nomenclature a été établi avant les réattributions. <a href="STANDARD_NOMENCLATURE.md">Standard permanent</a> Les treize religions antérieures ont été revues en français et en anglais. Quatre libellés changent et neuf sont conservés. Les identifiants restent les mêmes. Les agglomérations de traits, les professions des POP, les lois et la géométrie ont été préservées dans la passe de nomenclature.</p>
+<table>
+<thead>
+<tr>
+<th>Phase 3</th>
+<th>Phase 4</th>
+<th>Décision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Religion traditionnelle hawaïenne</td>
+<td>Hoʻomana Kahiko</td>
+<td>Expression hawaïenne documentée au XIXᵉ siècle pour les croyances plus anciennes, retenue comme libellé rétrospectif.</td>
+</tr>
+<tr>
+<td>Vodun du Dahomey</td>
+<td>Vodun</td>
+<td>Forme courte. La révision de cette étiquette est indépendante de l’extension ultérieure au fragment Éwé.</td>
+</tr>
+<tr>
+<td>Traditions òrìṣà</td>
+<td>Ìṣẹ̀ṣe</td>
+<td>Désignation yorùbá attestée aujourd’hui pour l’ensemble religieux. Le mot òrìṣà recouvre aussi les divinités.</td>
+</tr>
+<tr>
+<td>Religion akan</td>
+<td>Akan</td>
+<td>Raccourci conventionnel et localisé. La documentation d’<em>akom</em> consultée porte sur la médiumnité et son clergé.</td>
+</tr>
+</tbody>
+</table>
+<p>Les descriptifs retenus pour les traditions māories, de Tahiti, de Tonga, de Ryūkyū, de l’Imerina et de Formose découlent du périmètre de leurs sources. <a href="#noms">Justifications et icônes provisoires</a></p>
+<h2 id="rapport-corrections-historiques">Corrections historiques</h2>
+<table>
+<thead>
+<tr>
+<th>État et fragment</th>
+<th>Départ phase 3</th>
+<th>Phase 4</th>
+<th>Justification et portée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Togo, Ashanti (<code>STATE_TOGO</code>, <code>ASH</code>)</td>
+<td><strong>421 118</strong> Akan, Animisme</td>
+<td><strong>421 118</strong> Akan, Akan</td>
+<td>Même culture et même pouvoir de rattachement que le noyau ashanti d’Akan déjà modélisé. Le reclassement suit ce bloc existant. Les contrôles, alliances et suzerainetés à l’est de la Volta ont varié et la géométrie du mod simplifie ces relations. Aucune extrapolation aux Éwé, aux Fon ou aux Akan des établissements côtiers. Confiance moyenne pour l’extension au bloc. <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2E63632ACFBA70F02AA57B0AB757140D/S0002020600019338a.pdf/order_and_conflict_in_the_asante_empire_a_study_in_interest_group_relations.pdf">Étude sur l’Asante</a> · <a href="https://api.pageplace.de/preview/DT0400.9781135456702_A23803520/preview-9781135456702_A23803520.pdf">Akan States: Eighteenth Century</a></td>
+</tr>
+<tr>
+<td>Togo, Éwé (<code>STATE_TOGO</code>, <code>EWE</code>)</td>
+<td><strong>360 956</strong> Éwé, Animisme</td>
+<td><strong>360 956</strong> Éwé, Vodun, dont <strong>26 321</strong> dans le bloc scripté de type esclaves. Religion d’État Vodun.</td>
+<td>Les traditions <em>Vodu/Tro</em> d’Adja-Tado fournissent une parenté historique entre communautés éwé et fon. Faute de granularité locale, deux blocs du même fragment sont rattachés à l’entrée de jeu déjà existante. Ce choix ne fusionne ni les peuples ni les panthéons régionaux. Confiance moyenne. <a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ewe-and-fon">Encyclopedia of World Cultures, Ewe and Fon</a></td>
+</tr>
+<tr>
+<td>Kenya, Orma (<code>STATE_KENYA</code>, <code>ORM</code>)</td>
+<td><strong>19 740</strong> Oromo, Animisme</td>
+<td><strong>19 740</strong> Oromo, Waaqeffannaa. Religion d’État Waaqeffannaa.</td>
+<td>La documentation distingue les pratiques oromo antérieures à l’adoption locale de l’islam. Les Orma de la Tana se rattachent aux mouvements méridionaux des Oromo. Le bloc déjà classé Animisme sert de périmètre. Confiance moyenne pour l’attribution, élevée pour le nom. <a href="https://www.jstor.org/stable/28016378">The Gadaa System, perspective historique sur les Booranaa</a> · <a href="https://biometrics.ilri.org/Publication/Full%20Text/Irungu.pdf">Irungu, histoire des Orma</a></td>
+</tr>
+<tr>
+<td>Madagascar septentrional, Boina (<code>STATE_NORTH_MADAGASCAR</code>, <code>BOI</code>)</td>
+<td><strong>145 747</strong> Malgaches, Animisme</td>
+<td><strong>145 747</strong> Malgaches, Traditions sakalava. Religion d’État et religion de la souveraine identiques.</td>
+<td>Le système des ancêtres royaux, des reliques et de la médiumnité est attesté à Boina. Reconversion des deux blocs génériques au cœur du fragment. Les groupes sunnites et chrétiens conservent leurs entrées. Confiance élevée sur la cour, moyenne sur l’attribution de l’ensemble du bloc. <a href="https://www.metmuseum.org/it/essays/kingdoms-of-madagascar-maroserana-and-merina">Met, Maroserana and Merina</a></td>
+</tr>
+<tr>
+<td>Madagascar méridional, Menabe (<code>STATE_SOUTH_MADAGASCAR</code>, <code>MEB</code>)</td>
+<td><strong>124 352</strong> Malgaches, Animisme</td>
+<td><strong>124 352</strong> Malgaches, Traditions sakalava. Religion d’État identique.</td>
+<td>Même aire historique des dynasties maroserana et même convention limitée au noyau du fragment. Les petites implantations croisées de Boina et du Menabe dans les deux États gardent leur traitement antérieur. Confiance moyenne. <a href="https://www.metmuseum.org/ja/essays/kingdoms-of-madagascar-malagasy-funerary-arts">Met, Malagasy Funerary Arts</a></td>
+</tr>
+<tr>
+<td>Grand Caucase, Abkhazie (<code>STATE_GREATER_CAUCASUS</code>, <code>ABK</code>)</td>
+<td><strong>10 147</strong> Nord-Caucasiens orthodoxes et <strong>2 718</strong> sunnites</td>
+<td><strong>12 865</strong> Abkhaziens, avec les mêmes confessions. Culture primaire abkhazienne, patrie ajoutée et langue abkhaze distincte de l’adyguéen.</td>
+<td>Réemploi de la culture vanilla. Présence abkhazienne et diversité confessionnelle attestées, effectifs hérités d’une allocation du mod par surface. Le regroupement linguistique nord-ouest caucasien est conservé dans le groupe circassique du moteur. Confiance élevée pour langue et implantation, moyenne pour la portée des blocs. <a href="https://www.iranicaonline.org/articles/caucasus-ii/">Iranica, Language Contact</a> · <a href="https://dspace.nplg.gov.ge/bitstream/1234/423531/1/On_National_Political_Ethnical_And_Cultural_Identity.pdf">NPLG, contexte politique et culturel</a></td>
+</tr>
+<tr>
+<td>Tahiti (<code>STATE_TAHITI</code>, <code>PLY</code>)</td>
+<td><strong>301</strong> Français catholiques, plus <strong>126 872</strong> Polynésiens de religion tahitienne</td>
+<td><strong>126 872</strong> Polynésiens de religion tahitienne</td>
+<td>La population française provient du bloc vanilla 1836 de <strong>400</strong> personnes, ramené à <strong>301</strong> dans le mod. Le passage français de 1768 est bref. La mission catholique temporaire documentée est espagnole. Aucun de ces épisodes ne justifie un bloc résident français catholique de cette taille au 1ᵉʳ janvier 1776. Retrait ciblé, sans transfert. Confiance élevée pour l’anachronisme du bloc français. <a href="https://press.anu.edu.au/downloads/press/n4467/pdf/book.pdf">ANU Press, introduction, The Bounty from the Beach</a> · <a href="https://www.service-public.pf/dcp/wp-content/uploads/sites/25/2022/06/Taputapuatea-Cracovie.pdf">Direction de la culture, chronologie de Taputapuātea</a></td>
+</tr>
+</tbody>
+</table>
+<p>Le lot correspond à <strong>huit instructions</strong> religieuses réattribuées, <strong>deux instructions</strong> réattribuées culturellement et <strong>une instruction</strong> supprimée. Les chiffres sont des effectifs nominaux des fichiers et les choix portent sur des blocs de jeu existants. La réduction d’Animisme est de <strong>1 071 913</strong>. Le changement net mondial de <strong>−301</strong> s’explique par Tahiti.</p>
+<h2 id="rapport-affinites-et-conditions-de-jeu">Affinités et conditions de jeu</h2>
+<p>Le Vodun des fragments DAH et EWE est le <strong>même identifiant</strong> et donc la même religion aux yeux du moteur. Les traditions akan et Ìṣẹ̀ṣe ont des héritages et des groupes distincts. Des échanges historiques et la circulation des cultes dans le golfe de Guinée ne suffisent pas à établir un groupe mécanique commun. L’extension éwé couvre la parenté gbe directement documentée. Les blocs fon du Togo à <strong>60 164</strong> chacun restent à examiner. Un transfert basé sur leur ressemblance risquerait de traiter un doublon non établi comme deux attestations.</p>
+<p>Les traditions de l’Imerina et les traditions sakalava ont des héritages <strong>distincts</strong> dans un groupe religieux <strong>commun</strong>. Ce niveau modélise les parentés de pratiques autour des ancêtres et de la sacralité des dynasties. Il ne donne pas le score de même religion. L’identifiant historique du groupe de l’Imerina est conservé et son libellé en jeu devient « Traditions malgaches ». Waaqeffannaa reçoit son propre groupe et ne crée pas de lien par proximité avec des traditions nilotiques ou bantoues.</p>
+<p>Dans la loi Liberté de conscience, le composant religieux passe de <strong>0</strong> à <strong>+5</strong> pour une paire intertraditions malgaches par rapport au cas antérieur Imerina/Animisme. Une même religion vaut <strong>+20</strong> pour cette loi. Sous Religion d’État, le rapport même groupe vaut <strong>−10</strong> au lieu de <strong>−25</strong> pour des groupes sans lien. Ce sont des composantes des fichiers, à observer dans les infobulles avec les autres facteurs et les lois du pays. Le trait abkhaze et l’adyguéen sont distincts dans le même groupe linguistique. L’affinité linguistique correspond au niveau du groupe, pas à celle d’une langue identique.</p>
+<p>Les quatre nouvelles attributions de religions d’État sont <code>EWE</code>, <code>ORM</code>, <code>BOI</code> et <code>MEB</code>. Les déclencheurs d’événement et de décret qui contrôlent explicitement Animisme couvrent les religions introduites dans ce lot. Le décret couvre aussi Vodun pour la continuité des fragments qui utilisaient Animisme. Les lois, les conditions de formation et les tables d’acceptation conservent leurs règles. Les traditions polynésiennes conservent un groupe commun et leurs héritages distincts. Les noms et le groupe religieux oriental du jeu sont évalués à part des affiliations historiques.</p>
+<h2 id="rapport-dossiers-ouverts">Dossiers ouverts</h2>
+<table>
+<thead>
+<tr>
+<th>Périmètre</th>
+<th>Constat et suite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sahel et Sénégambie</td>
+<td>Les sources attestent une religion sérère et une portée distincte au Sine et au Saloum. Les blocs du mod y sont codés <code>mande</code> avec des minorités sunnites. Une attribution sérère exige de retrouver la provenance et la distribution de ces cohortes avant de substituer un ethnonyme. Le Mandé, les Bambara et les Mossi demandent des études de fragments distincts. <a href="https://afrosciences-antiquity.com/wp-content/uploads/2024/01/Version-integrale-Numero-2-SUNU-XALAAT.pdf">Étude de la théogonie seereer</a></td>
+</tr>
+<tr>
+<td>Congo et Afrique australe</td>
+<td>Le catholicisme de cour au Kongo et sa pratique locale restent modélisés par la religion commune. Pour Luba et Lunda, la parenté de la royauté sacrée et la mémoire rituelle donnent une piste de groupe. La clientèle des États et leurs populations composites empêchent de traduire directement une institution en distribution des croyances. Kuba, Grands Lacs, Nilotiques, Khoekhoe et San demandent leurs propres sources locales. <a href="https://www.metmuseum.org/de/essays/kingdoms-of-the-savanna-the-luba-and-lunda-empires">Met, Luba and Lunda</a> · <a href="../PHASE_3/SOURCES.md">Dossier de phase 3</a></td>
+</tr>
+<tr>
+<td>Madagascar</td>
+<td>Les populations des chefferies betsimisaraka sont traitées ailleurs dans l’inventaire. Le corpus d’ancêtres royaux sakalava ne suffit pas à leur attribuer cette tradition ni à trancher les minorités chrétiennes et musulmanes.</td>
+</tr>
+<tr>
+<td>Bouddhismes et Asie de l’Est</td>
+<td>Sakya constitue une institution historique distincte. Nyingma, les autres Kagyu et Bön demandent une localisation indépendante dans les blocs qui portent aujourd’hui Gelugpa. La phase 4 propose d’étudier un groupe tibétain et un ensemble dharmique à traits distincts. Le moteur ne donne qu’un groupe par héritage, donc le choix suppose de tester les pertes d’affinité avec les autres bouddhismes, l’hindouisme et le jaïnisme. Pour Qing, garder le confucianisme institutionnel séparé des cultes ancestraux, du taoïsme, du bouddhisme et des rites mandchous dans l’analyse. Les chiffres de la population chinoise ne permettent pas d’en déduire des proportions globales. <a href="https://texts.mandala.library.virginia.edu/text/introduction-sakya-polity">University of Virginia, Sakya Polity</a> · <a href="../PHASE_3/SOURCES.md">Dossier de phase 3</a></td>
+</tr>
+<tr>
+<td>Inde et Perse</td>
+<td>Les quatre blocs parsis explicitement identifiés en jeu gardent leur religion zoroastrienne et leur culture persane comme approximation. Les Parsis d’Inde justifient une culture distincte à étudier avec la langue gujaratie et les listes de noms adaptées. Les communautés de Yazd et Kerman sont attestées, mais leur effectif en 1776 à la résolution du scénario n’est pas isolé. Les implantations jaïnes supplémentaires exigent des blocs documentés. <a href="https://www.iranicaonline.org/articles/kerman-13-zoroastrians/">Iranica, Zoroastrians of Yazd and Kerman</a></td>
+</tr>
+<tr>
+<td>Amériques et Océanie</td>
+<td>Tahiti corrige un bloc colonial précis. Les chiffres béothuks, mi’kmaq et inuit de Terre-Neuve/Labrador continuent de nécessiter des sources par territoire et saison. Les traditions des Amériques et d’Australasie, les patries coloniales initiales, la Mélanésie et la Micronésie demandent des données locales et une revue de formation/migration. <a href="../PHASE_3/SOURCES.md">Dossier de phase 3</a></td>
+</tr>
+<tr>
+<td>Caucase et Sibérie</td>
+<td>Les populations ossètes, tchétchènes, daghestanaises, evenkes, évènes et nivkhes et les mélanges de l’Amour/Sakhaline nécessitent une correspondance territoriale et linguistique avant découpage. L’identifiant de pays Evenk à Sakhaline ne suffit pas à identifier les <strong>9 729</strong> Sibériens génériques du fragment.</td>
+</tr>
+<tr>
+<td>Algérie</td>
+<td>Les treize instructions orphelines résiduelles restent <strong>78 642</strong> personnes nominales. Alger <strong>1 130</strong>, Oran <strong>46 032</strong>, Constantine <strong>31 480</strong>. Les archives attestent des établissements et personnels consulaires ou commerciaux français, dont La Calle. Leurs chiffres ne valident pas ceux des blocs de 1836 et les juridictions de la concession, de l’enclave espagnole et des territoires locaux restent à préciser. <a href="https://archivesdiplomatiques.diplomatie.gouv.fr/ark%3A/14366/cpj0zh3gdkbs">Archives diplomatiques</a> · <a href="ANOMALIES_TERRITORIALES.tsv">Inventaire territorial</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="rapport-controles-statiques">Contrôles statiques</h2>
+<table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th style="text-align: right;">Phase 3</th>
+<th style="text-align: right;">Phase 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Définitions culturelles</td>
+<td style="text-align: right;">326</td>
+<td style="text-align: right;">326</td>
+</tr>
+<tr>
+<td>Définitions religieuses</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">32</td>
+</tr>
+<tr>
+<td>Instructions de création de POP</td>
+<td style="text-align: right;">6 796</td>
+<td style="text-align: right;">6 795</td>
+</tr>
+<tr>
+<td>Effectif nominal mondial</td>
+<td style="text-align: right;">837 291 287</td>
+<td style="text-align: right;">837 290 986</td>
+</tr>
+<tr>
+<td>Effectif sous Animisme</td>
+<td style="text-align: right;">52 080 607</td>
+<td style="text-align: right;">51 008 694</td>
+</tr>
+<tr>
+<td>États peuplés</td>
+<td style="text-align: right;">677</td>
+<td style="text-align: right;">677</td>
+</tr>
+<tr>
+<td>Instructions de patrie</td>
+<td style="text-align: right;">1 355</td>
+<td style="text-align: right;">1 356</td>
+</tr>
+<tr>
+<td>Effectif nominal des orphelins</td>
+<td style="text-align: right;">78 642</td>
+<td style="text-align: right;">78 642</td>
+</tr>
+</tbody>
+</table>
+<p>Le contrôle exhaustif compare les blocs de POP par fragment, profession et condition, vérifie les affinités modifiées, la géométrie, les lois, les religions d’État, les portées de script, les icônes installées et les clés bilingues. Les audits de ce périmètre ne signalent ni erreur de parsing ni doublon actif. Les quatorze icônes animistes et l’icône Gelugpa sont provisoires. La comparaison globale de l’intégration avec la branche historique révèle cinq lignes avec des espaces ou tabulations de fin hérités dans <code>gui/timemanip.gui</code>. La référence intégrée du contrôle est <code>6b6b6a7a</code>. Le delta de la phase 4 passe ce contrôle. Le statut de la phase 4 est <strong>IMPLEMENTED_READY_FOR_RUNTIME_VALIDATION</strong>. Le lancement en jeu, les tests du moteur et les benchmarks restent du ressort du mainteneur.</p>
+<h2 id="rapport-reproduction">Reproduction</h2>
+<p>Exécuter les audits sur les fichiers du scénario et le vanilla de référence <code>C:/Games/Victoria 3/game</code>. Le chemin <code>&lt;phase-3&gt;</code> est un checkout à <code>2797bc0c</code>. Les deux scripts finaux traitent les JSON issus des audits et se lancent depuis la racine de la phase 4.</p>
+<pre><code class="language-powershell">$d = 'docs/reports/map/CULTURES_RELIGIONS_1776'
+$v = 'C:/Games/Victoria 3/game'
+python -B &quot;$d/AUDIT.py&quot; '&lt;phase-3&gt;' $v &quot;$env:TEMP/aor-demography-3&quot;
+python -B &quot;$d/AUDIT.py&quot; . $v &quot;$env:TEMP/aor-demography-4&quot;
+$scope = if ((git branch --show-current) -eq &quot;integration/next-update&quot;) { &quot;6b6b6a7a&quot; } else { &quot;2797bc0c&quot; }
+python -B &quot;$d/PHASE_4/VALIDER.py&quot; &quot;$env:TEMP/aor-demography-3/mod.json&quot; &quot;$env:TEMP/aor-demography-4/mod.json&quot; $v --git-base $scope
+python -B &quot;$d/PHASE_4/GENERER.py&quot; &quot;$env:TEMP/aor-demography-3/mod.json&quot; &quot;$env:TEMP/aor-demography-4/mod.json&quot;
+git diff --check $scope
+</code></pre>
+<ul>
+<li><a href="CULTURES.tsv">Cultures</a> · <a href="RELIGIONS.tsv">Religions</a> · <a href="NOMS_MODIFIES.tsv">Noms modifiés</a> · <a href="AFFINITES.tsv">Affinités</a></li>
+<li><a href="COMPARATIF_ETATS.tsv">États comparés</a> · <a href="CHANGEMENTS.tsv">Changements de POP</a> · <a href="IMPLANTATIONS.tsv">Tous les blocs</a></li>
+<li><a href="ETATS_ET_RELIGIONS.tsv">Religions d’État</a> · <a href="PATRIES.tsv">Patries</a> · <a href="ANIMISTE_PAR_ETAT.tsv">Animisme</a></li>
+<li><a href="ICONES_PROVISOIRES.tsv">Icônes provisoires</a> · <a href="../PHASE_3/VALIDATION_JOUEUR_RAPPORT%C3%89E.md">Reçu régional phase 3</a></li>
+</ul>
+</article>
+<article id="protocole"><h1 id="protocole-validation-joueur-phase-4-cultures-religions-et-ia">Validation joueur · Phase 4 · Cultures, religions et IA</h1>
+<p><strong>Préparation.</strong> Dans le dépôt du mod, ouvrir <code>integration/next-update</code>. Sélectionner le playset habituel du fork local et Victoria 3 <strong>1.15.2</strong>, puis créer une partie solo au <strong>1ᵉʳ janvier 1776</strong>. Garder la partie en pause pour les relevés. Les identifiants entre parenthèses servent à repérer les États et fragments dans l’<a href="ATLAS.html">atlas</a>. Les valeurs sont des effectifs nominaux des scripts. Si l’interface arrondit, relever le chiffre détaillé ou la part. La même icône vanilla provisoire peut apparaître pour plusieurs religions.</p>
+<h2 id="protocole-a.treize-noms-a-verifier">A. Treize noms à vérifier</h2>
+<p>Ouvrir l’État, puis <strong>Population → Religions</strong>, survoler ou sélectionner la religion. Pour une religion officielle, ouvrir aussi le pays et vérifier la ligne de religion d’État. Vérifier d’abord en français, puis contrôler les quatre noms modifiés dans une interface anglaise quand elle est disponible. Conserver une capture d’un libellé absent, tronqué, mal accentué ou répété.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Pays / TAG · État</th>
+<th>Phase 3</th>
+<th>Phase 4 attendue · effectif témoin</th>
+<th>Critère</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N01</td>
+<td>Hawaï <code>HAW/HMA/HWA</code> · Hawaï <code>STATE_HAWAIIAN_ISLANDS</code></td>
+<td>Religion traditionnelle hawaïenne / Traditional Hawaiian Religion</td>
+<td><strong>Hoʻomana Kahiko</strong> dans les deux langues · <strong>101 376</strong> sur l’État entier</td>
+<td>PASS si le nom s’affiche avec lʻokina dans la carte et le panneau. FAIL si ancien nom, clé brute ou caractère absent.</td>
+</tr>
+<tr>
+<td>N02</td>
+<td>Îles māories <code>UNT/NTU/TTI</code> · île du Nord <code>STATE_NORTH_ISLAND</code> et île du Sud <code>STATE_SOUTH_ISLAND</code></td>
+<td>Religion traditionnelle māorie / Traditional Māori Religion</td>
+<td>Libellé conservé · <strong>87 000</strong> au nord, <strong>76 000</strong> au sud</td>
+<td>PASS si libellé attendu. FAIL si clé brute ou perte d’accent.</td>
+</tr>
+<tr>
+<td>N03</td>
+<td>Dahomey <code>DAH</code> · Dahomey <code>STATE_DAHOMEY</code></td>
+<td>Vodun du Dahomey / Dahomean Vodun</td>
+<td><strong>Vodun</strong> · <strong>270 706</strong> Fon. Même nom en religion d’État.</td>
+<td>PASS si Vodun dans les deux panneaux. FAIL si l’ancien complément ou une clé brute subsiste.</td>
+</tr>
+<tr>
+<td>N04</td>
+<td>Oyo <code>OYO</code> · États yorùbá <code>STATE_YORUBA_STATES</code></td>
+<td>Traditions òrìṣà / Òrìṣà traditions</td>
+<td><strong>Ìṣẹ̀ṣe</strong> · <strong>1 455 127</strong> Yorùbá. Même nom en religion d’État.</td>
+<td>PASS si les accents sont lisibles dans le pays et la population. FAIL si l’une des formes reste ancienne.</td>
+</tr>
+<tr>
+<td>N05</td>
+<td>Ashanti <code>ASH</code> · Côte-de-l’Or <code>STATE_GOLD_COAST</code></td>
+<td>Religion akan / Akan religion</td>
+<td><strong>Akan</strong> · <strong>410 127</strong> au noyau. Même nom en religion d’État.</td>
+<td>PASS si le champ affiche Akan, y compris dans un survol d’acceptation. FAIL si le mot Religion se répète.</td>
+</tr>
+<tr>
+<td>N06</td>
+<td>Antananarivo <code>MAD</code> · Madagascar septentrional <code>STATE_NORTH_MADAGASCAR</code></td>
+<td>Traditions de l’Imerina / Imerina traditions</td>
+<td>Libellé conservé · <strong>29 149</strong> chez MAD</td>
+<td>PASS si le texte et le groupe Traditions malgaches sont lisibles. FAIL si un identifiant remplace le nom.</td>
+</tr>
+<tr>
+<td>N07</td>
+<td>Ryūkyū <code>RYU</code> · Îles Ryūkyū <code>STATE_RYUKYU_ISLANDS</code></td>
+<td>Religion ryūkyūane / Ryukyuan religion</td>
+<td>Libellé conservé · <strong>138 473</strong> dans RYU</td>
+<td>PASS si la religion est lisible dans le fragment RYU. FAIL si confondue avec celle du fragment japonais.</td>
+</tr>
+<tr>
+<td>N08</td>
+<td>Communautés autochtones <code>FRS</code> · Formose <code>STATE_FORMOSA</code></td>
+<td>Traditions autochtones de Formose / Indigenous Formosan traditions</td>
+<td>Libellé conservé · <strong>130 277</strong> dans FRS</td>
+<td>PASS si libellé lisible en carte et comme foi d’État. FAIL si clé brute ou coupure empêchant la lecture.</td>
+</tr>
+<tr>
+<td>N09</td>
+<td>Tahiti <code>PLY</code> · Tahiti <code>STATE_TAHITI</code></td>
+<td>Religion tahitienne / Tahitian religion</td>
+<td>Libellé conservé · <strong>126 872</strong> Polynésiens</td>
+<td>PASS si nom attendu dans le pays et la population. FAIL si Animisme apparaît pour ces blocs.</td>
+</tr>
+<tr>
+<td>N10</td>
+<td>Tonga <code>TNG</code> · Tonga <code>STATE_TONGA</code></td>
+<td>Religion tongienne / Tongan religion</td>
+<td>Libellé conservé · <strong>30 000</strong></td>
+<td>PASS si nom attendu. FAIL si clé brute ou retour à Animisme.</td>
+</tr>
+<tr>
+<td>N11</td>
+<td>Bhoutan <code>BHU</code> · Himalaya oriental <code>STATE_EASTERN_HIMALAYAS</code></td>
+<td>Drukpa Kagyu</td>
+<td>Libellé conservé · <strong>112 316</strong></td>
+<td>PASS si Drukpa Kagyu reste distinct de Gelugpa. FAIL si l’une des deux entrées masque l’autre.</td>
+</tr>
+<tr>
+<td>N12</td>
+<td>Hindoustan <code>MUG</code> · Delhi <code>STATE_DELHI</code></td>
+<td>Jaïnisme / Jainism</td>
+<td>Libellé conservé · <strong>25 787</strong> dans MUG</td>
+<td>PASS si Jaïnisme est visible à côté des autres religions. FAIL si clé brute ou retour à Hindouisme.</td>
+</tr>
+<tr>
+<td>N13</td>
+<td>Bhavnagar <code>BHV</code> · Gujarat <code>STATE_GUJARAT</code></td>
+<td>Zoroastrisme / Zoroastrianism</td>
+<td>Libellé conservé · <strong>4 393</strong> chez BHV</td>
+<td>PASS si nom lisible. FAIL si retour à Animisme ou clé brute.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="protocole-b.historique-religions-detat-et-acceptation">B. Historique, religions d’État et acceptation</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Pays / TAG · État</th>
+<th>Interface</th>
+<th>Phase 3</th>
+<th>Phase 4 attendue</th>
+<th>Critère</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H01</td>
+<td>Ashanti <code>ASH</code> et Éwé <code>EWE</code> · Togo <code>STATE_TOGO</code></td>
+<td>Carte des propriétaires, Population et fiche Éwé</td>
+<td><strong>421 118</strong> Akan et <strong>360 956</strong> Éwé génériques</td>
+<td><strong>421 118</strong> Akan sous Akan chez ASH, <strong>360 956</strong> Éwé sous Vodun chez EWE, dont <strong>26 321</strong> en bloc de type esclaves. État EWE sous Vodun.</td>
+<td>PASS si le reclassement se limite aux trois blocs indiqués. FAIL si les Fon ou Éwé chez ASH sont réattribués par la mise à jour.</td>
+</tr>
+<tr>
+<td>H02</td>
+<td>Orma <code>ORM</code> et Sakuye <code>SKY</code> · Kenya <code>STATE_KENYA</code></td>
+<td>Population et fiche des deux pays</td>
+<td><strong>19 740</strong> Oromo génériques chez ORM</td>
+<td><strong>19 740</strong> Waaqeffannaa et religion d’État Waaqeffannaa chez ORM. Le groupe générique de <strong>28 925</strong> Oromo chez SKY sert de témoin.</td>
+<td>PASS si seuls les Orma ciblés changent. FAIL si bloc voisin modifié ou icône invalide.</td>
+</tr>
+<tr>
+<td>H03</td>
+<td>Boina <code>BOI</code> · Madagascar septentrional <code>STATE_NORTH_MADAGASCAR</code></td>
+<td>Population, religion d’État et fiche de la souveraine</td>
+<td><strong>145 747</strong> Animisme dans les blocs ciblés</td>
+<td><strong>145 747</strong> Traditions sakalava, même religion dans l’État et chez la souveraine.</td>
+<td>PASS si les trois panneaux concordent et les minorités restent visibles. FAIL si la souveraine demeure Animisme.</td>
+</tr>
+<tr>
+<td>H04</td>
+<td>Menabe <code>MEB</code> · Madagascar méridional <code>STATE_SOUTH_MADAGASCAR</code></td>
+<td>Population et religion d’État</td>
+<td><strong>124 352</strong> Animisme</td>
+<td><strong>124 352</strong> Traditions sakalava et foi d’État correspondante.</td>
+<td>PASS si les deux panneaux concordent. FAIL si groupe chrétien ou musulman remplacé.</td>
+</tr>
+<tr>
+<td>H05</td>
+<td>Abkhazie <code>ABK</code> · Grand Caucase <code>STATE_GREATER_CAUCASUS</code></td>
+<td>Cultures, affiliations religieuses, fiche du pays et carte des patries</td>
+<td><strong>10 147</strong> orthodoxes et <strong>2 718</strong> sunnites, tous Nord-Caucasiens</td>
+<td><strong>12 865</strong> Abkhaziens avec cette même répartition, culture principale et patrie abkhaziennes. Le trait Abkhaze appartient au groupe de l’adyguéen et reste distinct.</td>
+<td>PASS si les deux nombres et la patrie correspondent, et si l’interface présente une langue distincte. FAIL si foi ou culture de la Géorgie voisine modifiée.</td>
+</tr>
+<tr>
+<td>H06</td>
+<td>Tahiti <code>PLY</code> · Tahiti <code>STATE_TAHITI</code></td>
+<td>Population par religion, culture et propriétaire</td>
+<td><strong>301</strong> Français catholiques et <strong>126 872</strong> Polynésiens</td>
+<td><strong>0</strong> Français catholiques issus de ce bloc, <strong>126 872</strong> Polynésiens.</td>
+<td>PASS si seul le bloc hérité a disparu. FAIL si propriété, effectif polynésien ou foi de Tahiti a changé.</td>
+</tr>
+<tr>
+<td>H07</td>
+<td>Mascara <code>MAS</code> et Espagne <code>SPA</code> · Alger <code>STATE_ALGIERS</code>, Oran <code>STATE_ORAN</code> · Constantine <code>CON</code> et Aït Abbas <code>AIT</code> · <code>STATE_CONSTANTINE</code></td>
+<td>Carte des propriétaires</td>
+<td>Les <strong>78 642</strong> personnes des treize instructions résiduelles sont des chiffres nominaux d’orphelins</td>
+<td>Contrôle témoin ciblé. Les propriétaires de départ concordent avec la phase 3.</td>
+<td>PASS si aucun fragment français imprévu n’apparaît. FAIL si la propriété d’une province change.</td>
+</tr>
+<tr>
+<td>A01</td>
+<td>Boina <code>BOI</code> / Antananarivo <code>MAD</code> · <code>STATE_NORTH_MADAGASCAR</code></td>
+<td>Infobulle d’affinité religieuse, à loi égale</td>
+<td>Imerina / Animisme, groupes distincts</td>
+<td>Imerina / Sakalava, même groupe Traditions malgaches et héritages distincts. Composant de Liberté de conscience <strong>0 → +5</strong>, si cette loi est utilisée.</td>
+<td>PASS si même groupe et traditions distinctes. FAIL si la relation est comptée comme même religion ou groupes étrangers.</td>
+</tr>
+<tr>
+<td>A02</td>
+<td>Dahomey <code>DAH</code> / Éwé <code>EWE</code> · <code>STATE_DAHOMEY</code>, <code>STATE_TOGO</code></td>
+<td>Survol de religion et d’acceptation</td>
+<td>Vodun / Animisme</td>
+<td>Vodun des deux côtés. Sous Liberté de conscience, composant <strong>0 → +20</strong> à autres facteurs constants. Les groupes Akan, Ìṣẹ̀ṣe et Vodun restent distincts.</td>
+<td>PASS si identité et groupe attendus. FAIL si deux religions homonymes distinctes apparaissent.</td>
+</tr>
+<tr>
+<td>A03</td>
+<td>Abkhazie <code>ABK</code> et Circassie <code>CIR</code> · <code>STATE_GREATER_CAUCASUS</code>, <code>STATE_KUBAN</code></td>
+<td>Trait et groupe dans les fiches culturelles</td>
+<td>Langue de l’agrégat, sans groupe circassique</td>
+<td>Langues Abkhaze et adyguéenne distinctes dans le groupe circassique. Le groupe d’héritage culturel est préservé.</td>
+<td>PASS si la comparaison reconnaît le groupe seul pour la langue. FAIL si elle affirme une langue identique.</td>
+</tr>
+<tr>
+<td>S01</td>
+<td>Ashanti <code>ASH</code> · Togo <code>STATE_TOGO</code> et Boina <code>BOI</code> · <code>STATE_NORTH_MADAGASCAR</code></td>
+<td>Dépauser à vitesse basse jusqu’au <strong>8 janvier 1776</strong>, puis revenir aux panneaux</td>
+<td>Tests régionaux phase 3 rapportés réussis</td>
+<td>Les noms, religions officielles et blocs reclassés sont encore présents. Sur la branche intégrée, la règle dynamique agressive est proposée par défaut.</td>
+<td>PASS si la partie avance et les changements restent lisibles. FAIL si retour des anciens libellés, disparition inexpliquée ou arrêt de simulation.</td>
+</tr>
+</tbody>
+</table>
+<p>Pour reporter un écart, joindre l’identifiant du test, le TAG, la date, la langue d’interface, la loi active si pertinent et une capture. La sauvegarde est utile pour un écart après dépausé. Les essais d’acceptation détaillés et les mesures de performance de phase 3 n’ont pas été reproduits dans ce protocole.</p>
+</article>
+<article id="noms"><h1 id="noms-nomenclature-des-religions-du-mod">Nomenclature des religions du mod</h1>
+<p>Inventaire permanent des décisions appliquées à partir de la phase 4. Le <a href="STANDARD_NOMENCLATURE.md">standard obligatoire</a> relève du point 1j. Les dates des sources attestent des usages lexicaux ou des pratiques, selon la colonne. L’ensemble des icônes ci-dessous reste provisoire.</p>
+<table>
+<thead>
+<tr>
+<th>Identifiant</th>
+<th>Ancien FR / EN</th>
+<th>FR / EN courants</th>
+<th>Désignation, portée et nature</th>
+<th>Alternative et décision</th>
+<th>Confiance</th>
+<th>Icône vanilla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>aor1776_hawaiian_religion</td>
+<td>Religion traditionnelle hawaïenne / Traditional Hawaiian Religion</td>
+<td><strong>Hoʻomana Kahiko / Hoʻomana Kahiko</strong></td>
+<td>Forme normalisée de <em>Ka Hoomana Kahiko</em>, titre historique dans la presse hawaïenne signifiant culte ou religion des temps anciens. Le corpus du XIXᵉ siècle évoque les croyances autochtones antérieures.</td>
+<td>Désignation hawaïenne attestée après 1776, sans preuve d’un nom confessionnel unique en 1776. <em>Kahuna</em> désigne des spécialistes.</td>
+<td>Élevée pour le sens, moyenne pour la convention d’interface. <a href="https://www.oha.org/wp-content/uploads/OHA_MANA_LAHUI_KANAKA.pdf">Office of Hawaiian Affairs, p. 47–48 et section Ka Hoomana Kahiko</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_maori_religion</td>
+<td>Religion traditionnelle māorie / Traditional Māori Religion</td>
+<td><strong>Religion traditionnelle māorie / Traditional Māori Religion</strong></td>
+<td>Descriptif de plusieurs traditions māories autour des atua, de la généalogie et des usages rituels.</td>
+<td><em>Ngā karakia</em> désigne des prières ou incantations. <em>Tikanga Māori</em> s’étend à des coutumes plus larges.</td>
+<td>Élevée pour la portée du descriptif, dénomination unique non établie. <a href="https://teara.govt.nz/en/traditional-maori-religion-nga-karakia-a-te-maori">Te Ara, Traditional Māori religion</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_dahomean_vodun</td>
+<td>Vodun du Dahomey / Dahomean Vodun</td>
+<td><strong>Vodun / Vodun</strong></td>
+<td>Convention savante et régionale au singulier pour la tradition religieuse. Les <em>vodun</em> peuvent aussi désigner les puissances divines. Les études de la cour du Dahomey documentent leur institutionnalisation au XVIIIᵉ siècle.</td>
+<td>Le complément géographique est dispensable en interface. Conserver le périmètre dahoméen des POP déjà attribués.</td>
+<td>Élevée pour l’usage et la portée locale. <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2FCBF92A767FD8DE3615602F589C326E/9781009256155AR.pdf/Rituals__Runaways__and_the_Haitian_Revolution.pdf?event-type=FTLA">Rituals, Runaways, and the Haitian Revolution, Dahomey</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_yoruba_orisha</td>
+<td>Traditions òrìṣà / Òrìṣà traditions</td>
+<td><strong>Ìṣẹ̀ṣe / Ìṣẹ̀ṣe</strong></td>
+<td>Désignation yorùbá de tradition, employée aujourd’hui pour l’ensemble religieux par la recherche spécialisée. Cette étiquette conventionnelle couvre le modèle 1776 d’Oyo.</td>
+<td><em>Òrìṣà</em> désigne aussi les divinités. La désignation religieuse moderne Ìṣẹ̀ṣe évite cette ambiguïté. L’autodésignation confessionnelle à Oyo en 1776 reste non attestée ici.</td>
+<td>Élevée pour l’usage contemporain, moyenne pour l’usage rétrospectif. <a href="https://academic.oup.com/edited-volume/61663/chapter-abstract/553394165">Oxford, Yorùbá Indigenous Religion</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_akan_religion</td>
+<td>Religion akan / Akan religion</td>
+<td><strong>Akan / Akan</strong></td>
+<td>Convention descriptive abrégée, lisible dans un champ religieux. <em>Akan</em> est un ethnonyme. Le périmètre religieux exact reste celui des blocs documentés.</td>
+<td><em>Akom</em> couvre des pratiques médiumniques et le clergé <em>Akomfo</em>. L’article consulté porte sur ce périmètre et ne suffit pas à en faire le nom englobant de la religion historique.</td>
+<td>Élevée pour la prudence lexicale, moyenne pour le raccourci d’interface. <a href="https://doi.org/10.1093/jaarel/lfm091">Journal of the American Academy of Religion, étude sur Akom</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_imerina_religion</td>
+<td>Traditions de l’Imerina / Imerina traditions</td>
+<td><strong>Traditions de l’Imerina / Imerina traditions</strong></td>
+<td>Descriptif du périmètre merina. <em>Hasina</em> relève de la puissance et de la sacralité dans l’interprétation de Berg. <em>Razana</em> désigne les ancêtres.</td>
+<td>Les termes liés aux ancêtres et les usages plus larges des coutumes malgaches ne nomment pas une confession merina unique.</td>
+<td>Moyenne. <a href="https://www.cambridge.org/core/journals/history-in-africa/article/abs/writing-ideology-ranavalona-the-ancestral-bureaucrat/7C8543ADFE0C00D73213DF32A4C889D4">Berg, Writing Ideology</a> · <a href="https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers14-04/09821.pdf">IRD, Imerina</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_ryukyuan_religion</td>
+<td>Religion ryūkyūane / Ryukyuan religion</td>
+<td><strong>Religion ryūkyūane / Ryukyuan religion</strong></td>
+<td>Descriptif régional des institutions royales et insulaires représentées. Les <em>utaki</em> sont des sites sacrés et les <em>noro</em> des prêtresses.</td>
+<td>« Shintō ryūkyūan » masque les institutions et leurs trajectoires propres dans ce contexte. Aucune autodésignation générale suffisamment établie dans les sources consultées.</td>
+<td>Moyenne. <a href="https://www.mdpi.com/2077-1444/10/5/298">Rots, Strangers in the Sacred Grove</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_formosan_religion</td>
+<td>Traditions autochtones de Formose / Indigenous Formosan traditions</td>
+<td><strong>Traditions autochtones de Formose / Indigenous Formosan traditions</strong></td>
+<td>Descriptif au pluriel d’un agrégat territorial du mod. Les communautés austronésiennes de Taïwan ont des pratiques et des cosmologies diverses.</td>
+<td>Un nom siraya ou celui d’un rite d’une communauté serait trop étroit. La dénomination collective conserve la pluralité.</td>
+<td>Élevée pour la diversité, moyenne pour le regroupement de jeu. <a href="https://journals.sagepub.com/doi/10.1177/00377686241261281">The dynamic diversity of Taiwan’s Indigenous religions</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_tahitian_religion</td>
+<td>Religion tahitienne / Tahitian religion</td>
+<td><strong>Religion tahitienne / Tahitian religion</strong></td>
+<td>Descriptif régional provisoire. Les témoignages autour des voyages de Cook documentent les réseaux de <em>marae</em> et le culte de ʻOro.</td>
+<td>ʻOro désigne une divinité et son culte porte sur une partie de l’ensemble. <em>Mā‘ohi</em> désigne un peuple ou une identité plus large.</td>
+<td>Élevée pour le rejet de ʻOro comme désignation globale, moyenne pour l’agrégat. <a href="https://www.nma.gov.au/audio/captain-james-cook-series/transcripts/encounters-with-wondrous-things-the-historical-significance">National Museum of Australia, collection Cook–Forster</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_tongan_religion</td>
+<td>Religion tongienne / Tongan religion</td>
+<td><strong>Religion tongienne / Tongan religion</strong></td>
+<td>Descriptif régional. Mariner et Martin décrivent plusieurs catégories de divinités et d’esprits ainsi que des institutions et pratiques.</td>
+<td>Hikuleʻo et Tangaloa concernent des divinités et des généalogies particulières, avec des variantes. Aucun nom englobant robuste dans la source historique consultée.</td>
+<td>Moyenne. <a href="https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1817_Mariner_A710.02.html">Mariner et Martin, Account of the Natives of the Tonga Islands, II, 1817</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_drukpa_kagyu</td>
+<td>Drukpa Kagyu / Drukpa Kagyu</td>
+<td><strong>Drukpa Kagyu / Drukpa Kagyu</strong></td>
+<td>Nom reconnu d’une école précise du bouddhisme tibétain, institutionnellement établie au Bhoutan avant 1776.</td>
+<td>Conserver la forme lisible déjà employée en interface. « Kagyu » seul inclurait d’autres lignées.</td>
+<td>Élevée. <a href="https://academic.oup.com/edited-volume/62249/chapter-abstract/551426901">Oxford, Early History of the Drukpa Kagyü School</a> · <a href="https://rec.gov.bt/download/905/social-studies/5238/v-textbook-2024-5.pdf">Royal Education Council</a></td>
+<td>gelugpa.dds</td>
+</tr>
+<tr>
+<td>aor1776_jain</td>
+<td>Jaïnisme / Jainism</td>
+<td><strong>Jaïnisme / Jainism</strong></td>
+<td>Nom conventionnel de la tradition dérivé de <em>jina</em>, « vainqueur », en référence aux maîtres de la tradition.</td>
+<td>Conserver la désignation englobante. <em>Śvetāmbara</em> et <em>Digambara</em> désignent des courants particuliers.</td>
+<td>Élevée. <a href="https://www.britannica.com/topic/Jainism">Britannica, Jainism</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_zoroastrian</td>
+<td>Zoroastrisme / Zoroastrianism</td>
+<td><strong>Zoroastrisme / Zoroastrianism</strong></td>
+<td>Nom conventionnel de la religion associée à Zarathoustra. <em>Parsi</em> désigne une communauté et représente une partie de son aire.</td>
+<td>Conserver le nom commun aux traditions liées historiquement en Inde et en Iran.</td>
+<td>Élevée. <a href="https://www.britannica.com/topic/Zoroastrianism">Britannica, Zoroastrianism</a> · <a href="https://www.iranicaonline.org/articles/bombay-persian-communities-of/">Encyclopaedia Iranica, Bombay</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_sakalava_religion</td>
+<td>Entrée nouvelle</td>
+<td><strong>Traditions sakalava / Sakalava traditions</strong></td>
+<td>Descriptif des traditions des noyaux de Boina et du Menabe. Les royautés sakalava s’appuient sur les ancêtres royaux et leurs reliques avant 1776.</td>
+<td><em>Dady</em> et <em>tromba</em> nomment des formes rituelles ou leurs objets, d’une portée plus étroite.</td>
+<td>Élevée pour les institutions, moyenne pour l’étiquette d’ensemble et l’attribution aux blocs entiers. <a href="https://www.metmuseum.org/it/essays/kingdoms-of-madagascar-maroserana-and-merina">Met, Maroserana and Merina</a></td>
+<td>animist.dds</td>
+</tr>
+<tr>
+<td>aor1776_waaqeffannaa</td>
+<td>Entrée nouvelle</td>
+<td><strong>Waaqeffannaa / Waaqeffannaa</strong></td>
+<td>Nom oromo attesté pour la tradition de vénération de Waaqa. Le nom publié est employé rétrospectivement pour la pratique antérieure à la conversion de l’Orma.</td>
+<td><em>Waaqa</em> nomme la divinité. Éviter une extrapolation à tous les Oromo et réserver le reclassement au fragment Orma.</td>
+<td>Élevée pour la dénomination, moyenne pour son application au bloc Orma de 1776. <a href="https://www.jstor.org/stable/28016826">Religious Beliefs among the Oromo</a> · <a href="https://biometrics.ilri.org/Publication/Full%20Text/Irungu.pdf">Irungu, histoire des Orma</a></td>
+<td>animist.dds</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="cultures"><h1 id="cultures-nomenclature-culturelle-et-linguistique">Nomenclature culturelle et linguistique</h1>
+<table>
+<thead>
+<tr>
+<th>Identifiant</th>
+<th>FR / EN</th>
+<th>Nature, sens et choix</th>
+<th>Confiance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>abkhazian</td>
+<td>Abkhazien / Abkhazian</td>
+<td>Culture vanilla réemployée dans ABK. Ethnonyme de convention. Apsoua est une autodésignation, d’une portée différente du nom de langue.</td>
+<td>Élevée pour l’identification de la culture. Moyenne pour sa réattribution aux deux blocs agrégés dans le fragment du mod. <a href="https://www.britannica.com/place/Abkhazia">Abkhazia, Britannica</a></td>
+</tr>
+<tr>
+<td>aor1776_language_abkhaz</td>
+<td>Abkhaze / Abkhaz</td>
+<td>Langue abkhaze distincte de l’adyguéen. Le groupe circassique du moteur sert ici de groupe nord-ouest caucasien, sans fusion des deux langues.</td>
+<td>Élevée. <a href="https://www.iranicaonline.org/articles/caucasus-ii/">Iranica, Language Contact in the Caucasus</a></td>
+</tr>
+</tbody>
+</table>
+</article>
+</main>
+</body>
+</html>
