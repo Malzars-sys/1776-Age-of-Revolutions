@@ -1,0 +1,24 @@
+# Reconstruction culturelle autochtone · Amérique du Nord
+
+## Provenance des effectifs hérités
+
+Le vanilla 1836 fournit cinq instructions en Oklahoma. Quatre du fragment `SEQ` contiennent 2 000 Siouans, 1 200 Afro-Américains asservis, 8 000 Caddoans et 50 800 Cherokee. Le fragment `COM` contient 18 000 Siouans. L’import initial du mod (`b602804c`) réunit les cinq sous `COM`. Il conserve jusque dans le commentaire une référence à Webbers Falls en 1842. La passe cartographique `f34a6b88` ramène les effectifs à 1 441, 865, 5 760, 36 574 et 12 960. Les quatre fragments actuels `CAD`, `COM`, `OSG`, `WCH` reprennent le mélange et répartissent entre eux les 36 574 Cherokee à raison de 762, 9 905, 5 334 et 20 573. La phase 6 conserve ces cultures. La phase 7 leur applique le nouveau défaut religieux cherokee. Le vanilla affecte aussi 30 136 Cherokee au fragment américain en Arkansas, là où le premier lot cartographique du mod laisse 21 698 Cherokee sous `COM`.
+
+Le rapport de Couzat du 10 décembre 1775 atteste une présence cherokee dans le pays de la Saint-François, dont un incident à Mine La Motte. Les implantations de l’Arkansas et les traités des Old Settlers se précisent après la date de départ. Le mélange de 1836 en Oklahoma ne mesure donc pas une migration de 1776. L’enquête conserve une place pour les déplacements occidentaux précoces. [NPS, *Cultural Affiliation Statement*, section Cherokee](https://www.nps.gov/parkhistory/online_books/buff/cultural_affiliation.pdf)
+
+## Attributions appliquées
+
+| Dossier | Périmètre | Attribution retenue | Population |
+| --- | --- | --- | ---: |
+| NA-CAD | `CAD`, Oklahoma, Arkansas et Louisiane | Les 762, 3 116 et 500 Cherokee deviennent Caddo. Le bloc de 120 Caddo et ces trois blocs reçoivent la religion Caddo. Les confédérations caddoanes sont attestées sur la rivière Rouge, autour de son grand coude et à Natchitoches. | 4 498 |
+| NA-COM | `COM`, Oklahoma | Le bloc de 9 905 Cherokee devient Comanche, de religion Animiste. Le sud de l’Oklahoma et les Plaines méridionales entrent dans le périmètre historique du peuple. La patrie comanche se prolonge dans cet État. | 9 905 |
+| NA-WCH | `WCH`, Oklahoma | Les 20 573 Cherokee et les 3 240 Caddoans sont rattachés à la culture Wichita. Le village taovaya sur la rivière Rouge était attesté en 1759. Ses deux rives motivent les patries en Oklahoma et au Texas. Les petites cohortes comanches et apaches du Texas restent en place. | 23 813 |
+| NA-OSG | `OSG`, Missouri | Le bloc de 7 397 Cherokee devient Osage, avec patrie au Missouri. Les villages osages du Missouri fournissent le meilleur ancrage. La culture principale `siouan` reste secondaire pour les fragments non ventilés. | 7 397 |
+| NA-QPW | `QPW`, Arkansas | Le bloc de 6 027 Cherokee devient Quapaw. Des villages quapaws sont attestés près du Poste des Arkansas en 1779, sur le cours inférieur de la rivière. L’effectif est hérité et nettement supérieur au dénombrement publié pour 1803. | 6 027 |
+
+La patrie cherokee héritée du déplacement du XIXᵉ siècle est retirée d’Oklahoma. L’Arkansas conserve la patrie et les groupes encore incertains. L’attribution Missouri–`COM` demande une revue territoriale, à cause de la présence cherokee précoce près de la Saint-François et de la géographie contestable du fragment comanche. Les blocs Cherokee de `OSG` en Arkansas et Oklahoma, et les petites cohortes siouanes, caddoanes ou afro-américaines distribuées dans les quatre fragments d’Oklahoma, réclament un travail géographique ou démographique distinct. La mention de 1842 identifie l’origine d’une donnée héritée et ne suffit pas à documenter la population locale asservie en 1776. [Sources NA-CAD à NA-QPW](SOURCES.md)
+
+## Autres peuples étudiés
+
+- Les catégories `algonquian`, `muskogean`, `athabaskan`, `pueblo` et `hokan` couvrent des communautés dont les limites varient selon les États. Les études de phase 7 sur les villages moraves lenapes, les missions de la Pimería Alta, les pueblos et les traditions d’Alaska restent les points de départ. Un village, un dénombrement ou une source de langue doit permettre la correspondance avant une nouvelle attribution. [Dossier de phase 7](../PHASE_7/RELIGIONS_AUTOCHTONES_AMERIQUE_NORD.md)
+- Wichita, Osage et Quapaw reçoivent une langue propre, dans les familles caddoane et siouane déjà présentes. La langue n’implique aucune religion particulière. Les contacts et les rites documentés orientent une éventuelle recherche Wichita, Osage, Quapaw et comanche. Aucun mouvement de revitalisation postérieur ne sert de catégorie initiale. La catégorie `siouan` reste ambiguë chez les Pawnees, Cheyennes, Arapahos et autres pays de la région. La recherche doit les apparier à des implantations distinctes. [Suivi des mouvements ultérieurs #70](https://github.com/Malzars-sys/1776-Age-of-Revolutions/issues/70)

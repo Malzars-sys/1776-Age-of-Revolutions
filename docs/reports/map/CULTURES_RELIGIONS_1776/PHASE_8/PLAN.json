@@ -1,0 +1,66 @@
+{
+  "religions": {
+    "caddo_religion": ["Caddo", "Caddo", "caddo", "animist", [0.74, 0.45, 0.29], "north", "NA-CAD"],
+    "guna_religion": ["Guna", "Guna", "guna", "animist", [0.25, 0.64, 0.56], "central", "AM-GUN"],
+    "garifuna_religion": ["Garifuna", "Garifuna", "garifuna", "animist", [0.7, 0.54, 0.31], "central", "AM-GAR"],
+    "wayuu_religion": ["Wayuu", "Wayuu", "wayuu", "animist", [0.76, 0.46, 0.37], "south", "AM-WAY"],
+    "mapuche_religion": ["Mapuche", "Mapuche", "mapuche", "animist", [0.25, 0.52, 0.74], "south", "AM-MAP"],
+    "east_church": ["Église de l’Orient", "Church of the East", null, "coptic", [0.63, 0.43, 0.65], "middle_east", "MO-OUR"],
+    "saint_thomas_christian": ["Chrétiens de saint Thomas", "Saint Thomas Christians", null, "coptic", [0.43, 0.46, 0.73], "india", "AS-TRA"]
+  },
+  "cultures": {
+    "aor1776_wichita": ["Wichita", "Wichita", "heritage_plains_indian", "language_group_caddoan", "animist", [0.21, 0.64, 0.81], ["Eyasiquiche"]],
+    "aor1776_osage": ["Osage", "Osage", "heritage_plains_indian", "language_group_siouan", "animist", [0.14, 0.5, 0.71], ["Pawhuska"]],
+    "aor1776_quapaw": ["Quapaw", "Quapaw", "heritage_plains_indian", "language_group_siouan", "animist", [0.14, 0.68, 0.64], []],
+    "aor1776_mapuche": ["Mapuche", "Mapuche", "heritage_patagonian", null, "aor1776_mapuche_religion", [0.57, 0.44, 0.76], ["Curiñancu", "Guenupillan", "Caniecura"]]
+  },
+  "defaults": {
+    "aor1776_garifuna": ["protestant", "aor1776_garifuna_religion", 1, 5000],
+    "aor1776_guna": ["animist", "aor1776_guna_religion", 1, 2881]
+  },
+  "states": {
+    "CAD": ["animist", "aor1776_caddo_religion", null],
+    "WCH": ["animist", null, ["aor1776_wichita"]],
+    "OSG": ["animist", null, ["aor1776_osage", "siouan"]],
+    "QPW": ["animist", null, ["aor1776_quapaw"]],
+    "PAT": [null, null, ["patagonian", "aor1776_mapuche"]],
+    "H91": ["animist", "aor1776_mapuche_religion", ["aor1776_mapuche"]],
+    "K81": ["animist", "aor1776_guna_religion", null],
+    "C81": ["animist", "aor1776_garifuna_religion", null],
+    "WYU": [null, "aor1776_wayuu_religion", null]
+  },
+  "homelands": {
+    "STATE_OKLAHOMA": {"add":["aor1776_wichita", "comanche"], "remove":["cherokee"]},
+    "STATE_TEXAS": {"add":["aor1776_wichita"], "remove":[]},
+    "STATE_MISSOURI": {"add":["aor1776_osage"], "remove":[]},
+    "STATE_ARKANSAS": {"add":["aor1776_quapaw"], "remove":[]},
+    "STATE_LOS_RIOS": {"add":["aor1776_mapuche"], "remove":[]},
+    "STATE_ARAUCANIA": {"add":["aor1776_mapuche"], "remove":[]}
+  },
+  "pops": [
+    ["NA-CAD", "STATE_OKLAHOMA", "CAD", "cherokee", 762, "caddoan", "aor1776_caddo_religion"],
+    ["NA-CAD", "STATE_OKLAHOMA", "CAD", "caddoan", 120, null, "aor1776_caddo_religion"],
+    ["NA-CAD", "STATE_LOUISIANA", "CAD", "cherokee", 500, "caddoan", "aor1776_caddo_religion"],
+    ["NA-CAD", "STATE_ARKANSAS", "CAD", "cherokee", 3116, "caddoan", "aor1776_caddo_religion"],
+    ["NA-COM", "STATE_OKLAHOMA", "COM", "cherokee", 9905, "comanche", null],
+    ["NA-WCH", "STATE_OKLAHOMA", "WCH", "cherokee", 20573, "aor1776_wichita", null],
+    ["NA-WCH", "STATE_OKLAHOMA", "WCH", "caddoan", 3240, "aor1776_wichita", null],
+    ["NA-OSG", "STATE_MISSOURI", "OSG", "cherokee", 7397, "aor1776_osage", null],
+    ["NA-QPW", "STATE_ARKANSAS", "QPW", "cherokee", 6027, "aor1776_quapaw", null],
+    ["AM-MIS", "STATE_HONDURAS", "MKT", "miskito", 1803, null, "animist"],
+    ["AM-MIS", "STATE_NICARAGUA", "MKT", "miskito", 21598, null, "animist"],
+    ["AM-WAY", "STATE_ANTIOQUIA", "WYU", "guajiro", 7600, null, "aor1776_wayuu_religion"],
+    ["AM-MAP", "STATE_LOS_RIOS", "PAT", "patagonian", 33682, "aor1776_mapuche", null],
+    ["AM-MAP", "STATE_ARAUCANIA", "H91", "patagonian", 2246, "aor1776_mapuche", null],
+    ["MO-ZAI", "STATE_YEMEN", "ZAI", "yemenite", 535497, null, "aor1776_zaydi"],
+    ["MO-ZAI", "STATE_YEMEN", "ZAI", "yemenite", 7650, null, "aor1776_zaydi"],
+    ["MO-OUR", "STATE_URMIA", "PER", "assyrian", 35753, null, "aor1776_east_church"],
+    ["AS-TRA", "STATE_TRAVANCORE", "TRA", "malayalam", 144366, null, "aor1776_saint_thomas_christian"],
+    ["AS-TRA", "STATE_TRAVANCORE", "COC", "malayalam", 16268, null, "aor1776_saint_thomas_christian"],
+    ["AS-TRA", "STATE_TRAVANCORE", "NET", "malayalam", 17868, null, "aor1776_saint_thomas_christian"],
+    ["AF-MER", "STATE_NORTH_MADAGASCAR", "AHI", "malagasy", 376, null, "aor1776_imerina_religion"],
+    ["AF-MER", "STATE_NORTH_MADAGASCAR", "AVR", "malagasy", 376, null, "aor1776_imerina_religion"],
+    ["AF-MER", "STATE_NORTH_MADAGASCAR", "MAD", "malagasy", 376, null, "aor1776_imerina_religion"],
+    ["AF-SAK", "STATE_NORTH_MADAGASCAR", "BOI", "malagasy", 1880, null, "aor1776_sakalava_religion"]
+  ]
+}

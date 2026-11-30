@@ -1,6 +1,6 @@
 # Cultures et religions de 1776 · Phase 7
 
-Les données de départ révisées sont présentes sur `integration/next-update`. Les contrôles statiques passent sur le jeu canonique 1.15.0 et donnent les mêmes effectifs et résultats d'attribution avec les données Steam 1.15.2. Le [protocole joueur](PROTOCOLE_VALIDATION_JOUEUR.md) rassemble les vérifications en partie neuve.
+Les données de départ révisées sont présentes sur `integration/next-update`. Les contrôles statiques passent sur le jeu canonique 1.15.0 et donnent les mêmes effectifs et résultats d'attribution avec les données Steam 1.15.2. Le mainteneur a confirmé la réussite des [17 contrôles manuels de la phase 7](VALIDATION_JOUEUR_RAPPORTEE.md). Le [protocole joueur](PROTOCOLE_VALIDATION_JOUEUR.md) décrit les vérifications en partie neuve.
 
 ## Bilan des effectifs
 
@@ -51,7 +51,7 @@ Le [tableau complet](RELIGIONS.tsv) inclut toutes les religions définies, les e
 
 L'[atlas](ATLAS.html) permet de comparer dix scénarios et inclut les onze filtres de la phase 7. Chaque région sélectionnée donne accès aux religions, cultures, effectifs et TAG de rattachement disponibles. Le filtre catholique affiche zéro correction de POP. Le filtre sunnite et chiite montre Azal au titre du changement de religion d'État. Les [implantations](IMPLANTATIONS.tsv), [religions d'État](ETATS_ET_RELIGIONS.tsv) et [affinités](AFFINITES.tsv) sont aussi consultables en tableau.
 
-Les contrôles couvrent les invariants des POP et de la carte, les références, la syntaxe et l'encodage des fichiers révisés, les clés de localisation des religions dans les deux langues, les icônes et 17 attributions de religion d'État. Le test JavaScript vérifie la présence des dix scénarios et l'application des onze filtres sur les données des 677 régions. `git diff --check` passe. Les écrans, l'acceptation effective et le rechargement restent à vérifier en partie neuve. [Résultats et empreintes](VALIDATION_STATIQUE.json) · [Fichiers](FICHIERS.tsv)
+Les contrôles couvrent les invariants des POP et de la carte, les références, la syntaxe et l'encodage des fichiers révisés, les clés de localisation des religions dans les deux langues, les icônes et 17 attributions de religion d'État. Le test JavaScript vérifie la présence des dix scénarios et l'application des onze filtres sur les données des 677 régions. `git diff --check` passe. [Résultats et empreintes](VALIDATION_STATIQUE.json) · [Fichiers](FICHIERS.tsv)
 
 ## Reproduire les tableaux et la validation
 
